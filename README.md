@@ -11,7 +11,7 @@ This project demonstrates a complete DevOps CI/CD pipeline using **Git**, **Jenk
 
 ##  Architecture
 
-![Architecture Diagram](docs/jenkins-devops-architecture.png)
+![Architecture Diagram](docs/jenkins-devops-architecture-v1.png)
 
 ##  Workflow Overview
 1. Developer pushes code to GitHub.  
