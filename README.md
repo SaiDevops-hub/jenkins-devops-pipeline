@@ -59,7 +59,15 @@ The application was successfully deployed through a full CI/CD pipeline using **
 **Browser Output:**
 
 ![Final Output](docs/project-output.jpg)
-  
+
+## Setup images
+
+![Setup images](docs/Devops-project-2.jpg)
+![Setup images](docs/Devops-project-3.jpg)
+![Setup images](docs/Devops-project-4.jpg)
+
+
+
 
 
 Author: Shaik Sai Baji (DevOps Project)
