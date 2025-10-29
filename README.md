@@ -45,6 +45,21 @@ jenkins-pipeline-app/
 
 3. Run the container
     docker run -p 5000:5000 flask-app
-   
+
+
+ ## Final Output
+
+The application was successfully deployed through a full CI/CD pipeline using **Jenkins**, **Docker**, and **Kubernetes**.  
+
+ Jenkins pulled the latest code from GitHub  
+ Docker built the image and pushed it  
+ Kubernetes deployed the containerized Flask app  
+ Application accessible via Minikube service  
+
+**Browser Output:**
+
+![Final Output](docs/project-output.jpg)
+  
+
 
 Author: Shaik Sai Baji (DevOps Project)
